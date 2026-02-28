@@ -28,8 +28,8 @@
   "devDependencies": {
     "linkinator": "^5.0.2",
     "shx": "^0.3.4",
-    "vite": "^3.1.1",
-    "vitepress": "^1.0.0-alpha.4",
+    "vite": "^7.1.5",
+    "vitepress": "^1.6.4",
     "vue": "^3.2.37"
   },
   "dependencies": {
